@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdul Rehman Aziz – ACCA Accountant | Reporting, Consolidation, IFRS</title>
+<meta name="description" content="ACCA-qualified accountant covering the full accounting cycle: bookkeeping, technical accounting, close, consolidation and management reporting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E2433'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='%2332c29b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--card:#fff;--ink:#0e2433;--mut:#52687a;--line:#d5dee5;--acc:#0b7a5f;--acc2:#b57a12;--hero:#0e2433;--heroink:#eaf2f6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a141c;--card:#112230;--ink:#e6eef3;--mut:#9db1bf;--line:#223a4b;--acc:#32c29b;--acc2:#e0a53a;--hero:#081018;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a141c;--card:#112230;--ink:#e6eef3;--mut:#9db1bf;--line:#223a4b;--acc:#32c29b;--acc2:#e0a53a;--hero:#081018;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--acc)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.sub{color:var(--mut);max-width:62ch;margin:0 0 28px}
+.hero{background:var(--hero);color:var(--heroink);padding:56px 0 48px}
+.hero .w{display:grid;gap:36px;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,56px)}
+.hero p{color:#b9cbd6;max-width:52ch}
+.role{font-size:18px;color:#7fe0c3;margin:10px 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;border:1px solid #7fe0c3;color:#7fe0c3;text-decoration:none;font-weight:600}
+.btn.p{background:#32c29b;color:#06231b;border-color:#32c29b}
+.bd{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:3px 10px;border-radius:4px;font-size:13px;font-weight:600;margin:0 6px 6px 0}
+.bd i{width:9px;height:9px;border-radius:2px;background:var(--c)}
+.hero .bd{background:#13293a;border-color:#2a4558;color:#eaf2f6}
+.ledger{background:#0b1b27;border:1px solid #2a4558;border-radius:8px;padding:16px;font-size:14px;color:#cfe0ea}
+.ledger h3{font-size:15px;color:#7fe0c3;margin-bottom:10px}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.lg div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #2a4558;opacity:0;animation:in .5s forwards;animation-delay:calc(var(--i)*.45s)}
+.lg .t{border-bottom:0;border-top:2px solid #7fe0c3;font-weight:600;margin-top:4px}
+.ok{margin-top:10px;color:#7fe0c3;font-weight:600;opacity:0;animation:in .5s 3.2s forwards}
+@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.st b{font:600 30px Fraunces,Georgia,serif;color:var(--acc);display:block}
+.st span{color:var(--mut);font-size:14px}
+.track{position:relative;display:flex;gap:8px;overflow-x:auto;padding:14px 2px 18px;margin-bottom:6px}
+.track:before,.track:after{content:"";position:absolute;left:24px;right:24px;top:34px;height:3px;background:var(--line)}
+.track:after{background:var(--acc);right:auto;width:calc((100% - 48px)*var(--p,0));transition:width .6s}
+.sb{position:relative;z-index:1;flex:1 0 118px;background:none;border:0;color:var(--mut);font:inherit;cursor:pointer;text-align:center;padding:0 4px}
+.sb .n{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 8px;border-radius:50%;background:var(--card);border:2px solid var(--line);font-weight:600;transition:.3s}
+.sb[aria-selected=true]{color:var(--ink);font-weight:600}
+.sb[aria-selected=true] .n,.sb.done .n{background:var(--acc);border-color:var(--acc);color:#fff}
+.sb:focus-visible,.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.pn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;animation:in .5s}
+.pn h3{font-size:24px;margin-bottom:4px}
+.pn ul{padding-left:20px;margin:14px 0}
+.pn li{margin-bottom:6px}
+.pn .k{color:var(--mut);font-size:14px;margin:12px 0 6px}
+.ex{display:grid;gap:12px}
+.ro{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:14px 18px}
+.ro b{font-size:17px}.ro small{color:var(--mut);display:block}
+.pp{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:12px}
+.pp h3{font-size:19px;margin-bottom:6px}
+.pp p{margin:6px 0;color:var(--mut);font-size:15px}
+footer{padding:28px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.rv{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.lg div,.ok{opacity:1}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <div>
+  <h1>Abdul Rehman Aziz</h1>
+  <div class="role">ACCA-qualified accountant: reporting, consolidation, IFRS</div>
+  <p>I work across the whole accounting cycle, from the first journal entry to consolidated group financials and management reporting. Scroll down to follow one cycle, stage by stage, with the tools I use at each step.</p>
+  <div id="hb"></div>
+  <div class="btns" id="cta"></div>
+ </div>
+ <div class="ledger" aria-label="Animated example: a balanced ledger">
+  <h3>Month-end check: does it balance?</h3>
+  <div class="lg">
+   <div style="--i:0"><span>Inventory</span><span>4,200</span></div><div style="--i:1"><span>Accounts payable</span><span>4,200</span></div>
+   <div style="--i:2"><span>Right-of-use asset</span><span>3,600</span></div><div style="--i:3"><span>Lease liability</span><span>3,600</span></div>
+   <div style="--i:4"><span>Bank</span><span>1,500</span></div><div style="--i:5"><span>Revenue</span><span>1,500</span></div>
+   <div class="t" style="--i:6"><span>Debit</span><span>9,300</span></div><div class="t" style="--i:6"><span>Credit</span><span>9,300</span></div>
+  </div>
+  <div class="ok">✓ Balanced. Illustrative figures only.</div>
+ </div>
+</div></header>
+
+<main>
+<section><div class="w"><h2>Experience in numbers</h2><p class="sub">Scale of the work I have handled. Employer names are kept general for confidentiality.</p><div class="stats" id="stats"></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>One accounting cycle, end to end</h2><p class="sub">Select a stage, or let it play. Each one shows what I do and the systems I do it in.</p>
+ <div class="track" role="tablist" id="tr"></div><div id="pn" class="pn" role="tabpanel" aria-live="polite"></div></div></section>
+
+<section><div class="w"><h2>Experience</h2><p class="sub">Roles in reverse order.</p><div class="ex" id="ex"></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>Research</h2><p class="sub">Empirical work in audit quality and household debt.</p><div id="rs"></div></div></section>
+
+<section id="rvs"><div class="w"><h2>What clients and colleagues say</h2><div class="rv" id="rv"></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>Work with me</h2><p class="sub">Available for part-time and project work.</p><div class="btns" id="ct"></div></div></section>
+</main>
+<footer><div class="w">Employer details are kept general. Figures describe the scale of work handled and are rounded.</div></footer>
+
+<script>
+/* ========= EDIT YOUR CONTENT HERE ========= */
+const D={
+ links:{linkedin:"https://www.linkedin.com/in/abdul-rehman-aziz-0993b1146/",upwork:"",email:"",resume:""}, /* resume e.g. "resume.pdf" placed next to index.html */
+ hero:["ACCA","IFRS","Oracle","SAP","QuickBooks","Xero","Power BI","Tableau"],
+ stats:[[38,"","bank accounts reconciled, incl. foreign currency"],[5,"$M","monthly bank transactions reconciled"],[200,"+","rental contracts moved to IFRS 16"],[30,"$M","long-term debt managed across 10+ lenders"],[18,"$M","zero-based CAPEX budget prepared"],[2500,"","employees covered by payroll accounting"]],
+ stages:[
+ {t:"Record",h:"Bookkeeping and banks",i:["Kept books for several clients: journals for revenue, expenses, purchases and bank payments","Maintained the chart of accounts and classified every entry to the right category","Reconciled 38 bank accounts, including foreign currency, about $5M of monthly activity"],k:["QuickBooks","Xero","Excel"]},
+ {t:"Control",h:"General ledger, reconciliations, intercompany",i:["Month, quarter and year-end adjustments: accruals, deferrals, unearned revenue, provisions","Cut-off, substance over form and prudence applied on every booking","Reconciled high-volume accounts against sub-ledgers, chased and cleared differences","Intercompany reconciliations across a telecom group, including payables, receivables, accruals and IFRS 11 joint operations"],k:["Oracle","SAP"],x:"Oracle GL, Account Reconciliation, Intercompany; SAP FICO"},
+ {t:"Assets",h:"Fixed assets, inventory, leases",i:["Fixed asset register: creation, depreciation, impairment testing, remeasurement, disposal","Inventory from purchase to issue: weighted and moving average valuation, obsolescence provision, counts, EOQ and reorder points","Led the IFRS 16 rollout: liability and right-of-use asset, depreciation, interest, remeasurement, derecognition. Converted 200+ rental contracts"],k:["SAP","Oracle"],x:"SAP FA and MM; Oracle FA"},
+ {t:"Finance",h:"Debt and payroll",i:["Managed $30M of long-term debt from 10+ banks under IFRS 9, including borrowing cost capitalization","Tracked debt covenants and financing documentation","Payroll accounting for 2,500+ employees: salaries, allowances, tax deductions, bonus provisions and IAS 19 benefits"],k:["Excel"]},
+ {t:"Close",h:"Reporting and consolidation",i:["Prepared financial statements for clients and group subsidiaries under IFRS, local GAAP and statutory rules","Eliminated intragroup balances and built consolidated group financials","Monthly, quarterly and annual reporting cycles"],k:["Oracle","IFRS"],x:"Oracle FCCS"},
+ {t:"Analyse",h:"Management accounting and FP&A",i:["Monthly management reports: ARPU, EBITDA, cost per customer, budget vs OPEX and CAPEX, revenue outlook, departmental costing","Built a $18M zero-based CAPEX budget with planning and operating teams","Daily budget monitoring and monthly variance reports to management"],k:["Power BI","Tableau","Excel"]},
+ {t:"Assure",h:"Tax, controls and audit",i:["Income tax return and SECP annual return for an SME client; sales tax estimates","Reviewed revenue under IFRS 15, including expected credit loss and warranty provisions","Internal controls over financial reporting (SOX), risk assessment, risk register and risk-based audit plans"],k:["IFRS"]}],
+ jobs:[["Senior Executive, Finance and Accounts","Telenor Shared Services, Islamabad","2026 to present","Group consolidation, intercompany reconciliations, IFRS notes, ESG reporting, Oracle FCCS and EPM"],["Finance Executive, Internal Audit","Nayatel, Islamabad","2024 to 2025","Internal audits, CAPEX budgets and variance analysis, risk assessment, support for external audits"],["Audit and Tax Associate","Mansoor and Co Tax Consultants, Islamabad","2022 to 2024","Statutory audits across industries, working papers, financial statements, internal control evaluation"],["Finance Domain Expert AI Trainer","Turing (remote)","2026","Reviewed AI answers to accounting and finance problems, validated calculations and treatments"]],
+ papers:[["Impact of auditor’s industry specialization on audit quality: empirical analysis from listed companies from Pakistan","SSRN preprint, 2024, with Hanzalah-bin Tahir","Regression study of listed Pakistani companies, 2018 to 2022, using accruals as the audit quality measure. Industry specialization at the strictest level has a significant effect on audit quality.","https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4892781"],["The role of various factors in accumulation of household debt on OECD countries","Bulletin of Business and Economics, Vol. 13 No. 3, 2024 (co-author)","Panel study of 30 OECD countries, 1995 to 2022, using fixed effects, random effects and PCSE estimators.","https://bbejournal.com/BBE/article/view/1023"]],
+ reviews:[] /* add: {q:"exact quote",by:"Name, role or Upwork client"} */
+};
+/* ========= END OF CONTENT ========= */
+const C={ACCA:"#c8102e",IFRS:"#1f4e8c",Oracle:"#c74634",SAP:"#0070f2",QuickBooks:"#2ca01c",Xero:"#13b5ea","Power BI":"#f2c811",Tableau:"#e97627",Excel:"#217346"};
+const $=s=>document.querySelector(s),bd=n=>`<span class="bd" style="--c:${C[n]||"#888"}"><i></i>${n}</span>`;
+$("#hb").innerHTML=D.hero.map(bd).join("");
+const L=D.links,b=(u,t,p)=>u?`<a class="btn${p?" p":""}" href="${u}" ${u.startsWith("http")?'target="_blank" rel="noopener"':""}>${t}</a>`:"";
+$("#cta").innerHTML=b(L.upwork,"Hire me on Upwork",1)+b(L.resume,"Download resume")+b(L.linkedin,"LinkedIn");
+$("#ct").innerHTML=b(L.upwork,"Hire me on Upwork",1)+b(L.email&&"mailto:"+L.email,"Email")+b(L.linkedin,"LinkedIn")+b(L.resume,"Resume (PDF)");
+$("#stats").innerHTML=D.stats.map(s=>{const p=s[1]==="$M"||s[1]==="$M";return `<div class="st"><b data-to="${s[0]}" data-pre="${s[1]==="$M"?"$":""}" data-suf="${s[1]==="$M"?"M":s[1]==="+"?"+":""}">0</b><span>${s[2]}</span></div>`}).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,to=+el.dataset.to,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=el.dataset.pre+Math.round(to*k).toLocaleString()+el.dataset.suf;k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}));
+document.querySelectorAll("[data-to]").forEach(e=>io.observe(e));
+let cur=0,timer;
+const tr=$("#tr");
+tr.innerHTML=D.stages.map((s,i)=>`<button class="sb" role="tab" data-i="${i}"><span class="n">${i+1}</span>${s.t}</button>`).join("");
+function show(i){cur=i;tr.style.setProperty("--p",i/(D.stages.length-1));tr.querySelectorAll(".sb").forEach((e,j)=>{e.setAttribute("aria-selected",j===i);e.classList.toggle("done",j<i)});
+ const s=D.stages[i],p=$("#pn");p.style.animation="none";p.offsetWidth;p.style.animation="";
+ p.innerHTML=`<h3>${i+1}. ${s.h}</h3><ul>${s.i.map(x=>`<li>${x}</li>`).join("")}</ul><div class="k">Tools at this stage${s.x?": "+s.x:""}</div>${s.k.map(bd).join("")}`}
+tr.onclick=e=>{const x=e.target.closest(".sb");if(x){clearInterval(timer);show(+x.dataset.i)}};
+show(0);
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)timer=setInterval(()=>show((cur+1)%D.stages.length),6000);
+$("#ex").innerHTML=D.jobs.map(j=>`<div class="ro"><b>${j[0]}</b><small>${j[1]}, ${j[2]}</small><div>${j[3]}</div></div>`).join("");
+$("#rs").innerHTML=D.papers.map(p=>`<div class="pp"><h3>${p[0]}</h3><small>${p[1]}</small><p>${p[2]}</p><a href="${p[3]}" target="_blank" rel="noopener">Read the paper</a></div>`).join("");
+D.reviews.length?$("#rv").innerHTML=D.reviews.map(r=>`<div class="pp"><p style="color:var(--ink)">“${r.q}”</p><small>${r.by}</small></div>`).join(""):$("#rvs").remove();
+</script>
+</body>
+</html>
