@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdul Rehman Aziz – ACCA Accountant | Reporting, Consolidation, IFRS</title>
+<meta name="description" content="ACCA-qualified accountant covering the full accounting cycle: bookkeeping, technical accounting, close, consolidation and management reporting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E2433'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='%2332c29b' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--card:#fff;--ink:#0e2433;--mut:#52687a;--line:#d5dee5;--acc:#0b7a5f;--acc2:#b57a12;--hero:#0e2433;--heroink:#eaf2f6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a141c;--card:#112230;--ink:#e6eef3;--mut:#9db1bf;--line:#223a4b;--acc:#32c29b;--acc2:#e0a53a;--hero:#081018;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a141c;--card:#112230;--ink:#e6eef3;--mut:#9db1bf;--line:#223a4b;--acc:#32c29b;--acc2:#e0a53a;--hero:#081018;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--acc)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.sub{color:var(--mut);max-width:62ch;margin:0 0 28px}
+.hero{background:var(--hero);color:var(--heroink);padding:56px 0 48px}
+.hero .w{display:grid;gap:36px;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,56px)}
+.hero p{color:#b9cbd6;max-width:52ch}
+.role{font-size:18px;color:#7fe0c3;margin:10px 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;border:1px solid #7fe0c3;color:#7fe0c3;text-decoration:none;font-weight:600}
+.btn.p{background:#32c29b;color:#06231b;border-color:#32c29b}
+.bd{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:3px 10px;border-radius:4px;font-size:13px;font-weight:600;margin:0 6px 6px 0}
+.bd i{width:9px;height:9px;border-radius:2px;background:var(--c)}
+.hero .bd{background:#13293a;border-color:#2a4558;color:#eaf2f6}
+.ledger{background:#0b1b27;border:1px solid #2a4558;border-radius:8px;padding:16px;font-size:14px;color:#cfe0ea}
+.ledger h3{font-size:15px;color:#7fe0c3;margin-bottom:10px}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.lg div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #2a4558;opacity:0;animation:in .5s forwards;animation-delay:calc(var(--i)*.45s)}
+.lg .t{border-bottom:0;border-top:2px solid #7fe0c3;font-weight:600;margin-top:4px}
+.ok{margin-top:10px;color:#7fe0c3;font-weight:600;opacity:0;animation:in .5s 3.2s forwards}
+@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.st b{font:600 30px Fraunces,Georgia,serif;color:var(--acc);display:block}
+.st span{color:var(--mut);font-size:14px}
+.track{position:relative;display:flex;gap:8px;overflow-x:auto;padding:14px 2px 18px;margin-bottom:6px}
+.track:before,.track:after{content:"";position:absolute;left:24px;right:24px;top:34px;height:3px;background:var(--line)}
+.track:after{background:var(--acc);right:auto;width:calc((100% - 48px)*var(--p,0));transition:width .6s}
+.sb{position:relative;z-index:1;flex:1 0 118px;background:none;border:0;color:var(--mut);font:inherit;cursor:pointer;text-align:center;padding:0 4px}
+.sb .n{display:grid;place-items:center;width:40px;height:40px;margin:0 auto 8px;border-radius:50%;background:var(--card);border:2px solid var(--line);font-weight:600;transition:.3s}
+.sb[aria-selected=true]{color:var(--ink);font-weight:600}
+.sb[aria-selected=true] .n,.sb.done .n{background:var(--acc);border-color:var(--acc);color:#fff}
+.sb:focus-visible,.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.pn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;animation:in .5s}
+.pn h3{font-size:24px;margin-bottom:4px}
+.pn ul{padding-left:20px;margin:14px 0}
+.pn li{margin-bottom:6px}
+.pn .k{color:var(--mut);font-size:14px;margin:12px 0 6px}
+.ex{display:grid;gap:12px}
+.ro{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:14px 18px}
+.ro b{font-size:17px}.ro small{color:var(--mut);display:block}
+.pp{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px;margin-bottom:12px}
+.pp h3{font-size:19px;margin-bottom:6px}
+.pp p{margin:6px 0;color:var(--mut);font-size:15px}
+footer{padding:28px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+.rv{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.lg div,.ok{opacity:1}html{scroll-behavior:auto}}
+.fx{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.fx.on{opacity:1;transform:none}
+section+section{border-top:1px solid var(--line)}
+.mq{overflow:hidden;margin:6px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mt{display:flex;gap:30px;width:max-content;animation:mv 40s linear infinite}
+.mq.r .mt{animation-direction:reverse}.mq:hover .mt{animation-play-state:paused}
+@keyframes mv{to{transform:translateX(-50%)}}
+.mi{display:flex;align-items:center;gap:8px;font-weight:600;white-space:nowrap}
+.mk{display:grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--c);color:#fff;font-size:12px}
+.mi img{height:28px}
+.ck{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px;max-width:720px}
+.pb{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.pb i{display:block;height:100%;width:0;background:var(--acc);transition:width .5s}
+.pc{display:flex;justify-content:space-between;align-items:center;margin:8px 0 12px;color:var(--mut);font-size:14px}
+.rpb{background:none;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:5px 12px;font:inherit;font-weight:600;cursor:pointer}
+.tk{display:flex;align-items:center;gap:12px;padding:9px 4px;border-bottom:1px dashed var(--line);cursor:pointer}
+.tk .bx{flex:none;width:22px;height:22px;border:2px solid var(--line);border-radius:5px;display:grid;place-items:center;color:transparent;transition:.3s}
+.tk.on .bx{background:var(--acc);border-color:var(--acc);color:#fff;transform:scale(1.1)}
+.tk.on .t{color:var(--mut);text-decoration:line-through}
+.tk:focus-visible{outline:3px solid var(--acc2)}
+.dy{margin-left:auto;font-size:12px;color:var(--acc2);font-weight:600}
+.sk{display:grid;grid-template-columns:minmax(120px,210px) 1fr;gap:4px 16px;align-items:center;margin-bottom:14px}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.sk small{grid-column:2;color:var(--mut)}
+.calc{display:grid;grid-template-columns:1fr 1.4fr;gap:22px;margin-bottom:16px}
+.calc label{display:block;font-size:14px;color:var(--mut);margin-bottom:12px}
+.calc input,.calc select{display:block;width:100%;margin-top:4px;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.co{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}.co .st b{font-size:22px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+details{margin-top:12px}summary{cursor:pointer;color:var(--acc);font-weight:600}
+@media(max-width:760px){.calc{grid-template-columns:1fr}.sk{grid-template-columns:1fr}.sk small{grid-column:1}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+ <div>
+  <h1>Abdul Rehman Aziz</h1>
+  <div class="role">ACCA-qualified accountant: reporting, consolidation, IFRS</div>
+  <p>I work across the whole accounting cycle, from the first journal entry to consolidated group financials and management reporting. Scroll down to follow one cycle, stage by stage, with the tools I use at each step.</p>
+  <div id="hb"></div>
+  <div class="btns" id="cta"></div>
+ </div>
+ <div class="ledger" aria-label="Animated example: a balanced ledger">
+  <h3>Month-end check: does it balance?</h3>
+  <div class="lg">
+   <div style="--i:0"><span>Inventory</span><span>4,200</span></div><div style="--i:1"><span>Accounts payable</span><span>4,200</span></div>
+   <div style="--i:2"><span>Right-of-use asset</span><span>3,600</span></div><div style="--i:3"><span>Lease liability</span><span>3,600</span></div>
+   <div style="--i:4"><span>Bank</span><span>1,500</span></div><div style="--i:5"><span>Revenue</span><span>1,500</span></div>
+   <div class="t" style="--i:6"><span>Debit</span><span>9,300</span></div><div class="t" style="--i:6"><span>Credit</span><span>9,300</span></div>
+  </div>
+  <div class="ok">✓ Balanced. Illustrative figures only.</div>
+ </div>
+</div></header>
+
+<main>
+<section><div class="w"><h2>Experience in numbers</h2><p class="sub">Scale of the work I have handled. Employer names are kept general for confidentiality.</p><div class="stats" id="stats"></div></div></section>
+
+<section style="padding:30px 0"><div class="w"><div class="mq" aria-label="Tools and credentials"><div class="mt" id="mt1"></div></div><div class="mq r" aria-label="Organisations"><div class="mt" id="mt2"></div></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>One accounting cycle, end to end</h2><p class="sub">Select a stage, or let it play. Each one shows what I do and the systems I do it in.</p>
+ <div class="track" role="tablist" id="tr"></div><div id="pn" class="pn" role="tabpanel" aria-live="polite"></div></div></section>
+
+<section><div class="w"><h2>Month-end close, step by step</h2><p class="sub">A typical close sequence. Tick the tasks yourself or press replay.</p><div class="ck"><div class="pb"><i id="pf"></i></div><div class="pc"><span id="pt">0 of 0 done</span><button class="rpb" id="rp">Replay</button></div><div id="cl"></div></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>Skills by tool and level</h2><p class="sub">Scale: 1 aware, 3 working, 5 expert. The note under each bar shows where the tool fits in the cycle.</p><div id="sk"></div></div></section>
+
+<section><div class="w"><h2>IFRS 16 lease calculator</h2><p class="sub">Enter a lease to see the opening liability, the right-of-use asset and the interest. Simplified: no initial direct costs, incentives or variable payments. Any currency.</p>
+<div class="calc"><div><label>Payment per month<input id="lp" type="number" min="0" value="5000"></label><label>Lease term in months<input id="ln" type="number" min="1" max="360" value="60"></label><label>Annual discount rate, %<input id="lr" type="number" min="0" step="0.1" value="8"></label><label>Payments made<select id="lt"><option value="e">At the end of each month</option><option value="s">At the start of each month</option></select></label></div><div class="co" id="lo"></div></div>
+<svg id="lc" viewBox="0 0 360 90" width="100%" height="90" role="img" aria-label="Lease liability falling over the lease term"></svg><small style="color:var(--mut)">Lease liability over the term</small>
+<details><summary>First 12 months of the schedule</summary><div style="overflow-x:auto"><table id="ls"></table></div></details></div></section>
+
+<section><div class="w"><h2>Experience</h2><p class="sub">Roles in reverse order.</p><div class="ex" id="ex"></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>Research</h2><p class="sub">Empirical work in audit quality and household debt.</p><div id="rs"></div></div></section>
+
+<section id="rvs"><div class="w"><h2>What clients and colleagues say</h2><div class="rv" id="rv"></div></div></section>
+
+<section style="background:var(--card)"><div class="w"><h2>Work with me</h2><p class="sub">Available for part-time and project work.</p><div class="btns" id="ct"></div></div></section>
+</main>
+<footer><div class="w">Employer details are kept general. Figures describe the scale of work handled and are rounded.</div></footer>
+
+<script>
+/* ========= EDIT YOUR CONTENT HERE ========= */
+const D={
+ links:{linkedin:"https://www.linkedin.com/in/abdul-rehman-aziz-0993b1146/",upwork:"",email:"",resume:""}, /* resume e.g. "resume.pdf" placed next to index.html */
+ hero:["ACCA","IFRS","Oracle","SAP","QuickBooks","Xero","Power BI","Tableau"],
+ stats:[[38,"","bank accounts reconciled, incl. foreign currency"],[5,"$M","monthly bank transactions reconciled"],[200,"+","rental contracts moved to IFRS 16"],[30,"$M","long-term debt managed across 10+ lenders"],[18,"$M","zero-based CAPEX budget prepared"],[2500,"","employees covered by payroll accounting"]],
+ stages:[
+ {t:"Record",h:"Bookkeeping and banks",i:["Kept books for several clients: journals for revenue, expenses, purchases and bank payments","Maintained the chart of accounts and classified every entry to the right category","Reconciled 38 bank accounts, including foreign currency, about $5M of monthly activity"],k:["QuickBooks","Xero","Excel"]},
+ {t:"Control",h:"General ledger, reconciliations, intercompany",i:["Month, quarter and year-end adjustments: accruals, deferrals, unearned revenue, provisions","Cut-off, substance over form and prudence applied on every booking","Reconciled high-volume accounts against sub-ledgers, chased and cleared differences","Intercompany reconciliations across a telecom group, including payables, receivables, accruals and IFRS 11 joint operations"],k:["Oracle","SAP"],x:"Oracle GL, Account Reconciliation, Intercompany; SAP FICO"},
+ {t:"Assets",h:"Fixed assets, inventory, leases",i:["Fixed asset register: creation, depreciation, impairment testing, remeasurement, disposal","Inventory from purchase to issue: weighted and moving average valuation, obsolescence provision, counts, EOQ and reorder points","Led the IFRS 16 rollout: liability and right-of-use asset, depreciation, interest, remeasurement, derecognition. Converted 200+ rental contracts"],k:["SAP","Oracle"],x:"SAP FA and MM; Oracle FA"},
+ {t:"Finance",h:"Debt and payroll",i:["Managed $30M of long-term debt from 10+ banks under IFRS 9, including borrowing cost capitalization","Tracked debt covenants and financing documentation","Payroll accounting for 2,500+ employees: salaries, allowances, tax deductions, bonus provisions and IAS 19 benefits"],k:["Excel"]},
+ {t:"Close",h:"Reporting and consolidation",i:["Prepared financial statements for clients and group subsidiaries under IFRS, local GAAP and statutory rules","Eliminated intragroup balances and built consolidated group financials","Monthly, quarterly and annual reporting cycles"],k:["Oracle","IFRS"],x:"Oracle FCCS"},
+ {t:"Analyse",h:"Management accounting and FP&A",i:["Monthly management reports: ARPU, EBITDA, cost per customer, budget vs OPEX and CAPEX, revenue outlook, departmental costing","Built a $18M zero-based CAPEX budget with planning and operating teams","Daily budget monitoring and monthly variance reports to management"],k:["Power BI","Tableau","Excel"]},
+ {t:"Assure",h:"Tax, controls and audit",i:["Income tax return and SECP annual return for an SME client; sales tax estimates","Reviewed revenue under IFRS 15, including expected credit loss and warranty provisions","Internal controls over financial reporting (SOX), risk assessment, risk register and risk-based audit plans"],k:["IFRS"]}],
+ jobs:[["Senior Executive, Finance and Accounts","Telenor Shared Services, Islamabad","2026 to present","Group consolidation, intercompany reconciliations, IFRS notes, ESG reporting, Oracle FCCS and EPM"],["Finance Executive, Internal Audit","Nayatel, Islamabad","2024 to 2025","Internal audits, CAPEX budgets and variance analysis, risk assessment, support for external audits"],["Audit and Tax Associate","Mansoor and Co Tax Consultants, Islamabad","2022 to 2024","Statutory audits across industries, working papers, financial statements, internal control evaluation"],["Finance Domain Expert AI Trainer","Turing (remote)","2026","Reviewed AI answers to accounting and finance problems, validated calculations and treatments"]],
+ papers:[["Impact of auditor’s industry specialization on audit quality: empirical analysis from listed companies from Pakistan","SSRN preprint, 2024, with Hanzalah-bin Tahir","Regression study of listed Pakistani companies, 2018 to 2022, using accruals as the audit quality measure. Industry specialization at the strictest level has a significant effect on audit quality.","https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4892781"],["The role of various factors in accumulation of household debt on OECD countries","Bulletin of Business and Economics, Vol. 13 No. 3, 2024 (co-author)","Panel study of 30 OECD countries, 1995 to 2022, using fixed effects, random effects and PCSE estimators.","https://bbejournal.com/BBE/article/view/1023"]],
+ logos:{}, /* optional official logo files, e.g. Oracle:"assets/oracle.svg" or "Telenor Shared Services":"assets/telenor.png" */
+ close:[["Day 1","Cut-off and sub-ledger close"],["Day 1","Bank and cash reconciliations"],["Day 2","Accruals, prepayments and provisions"],["Day 2","Intercompany matching and settlement"],["Day 3","Depreciation, leases and inventory valuation"],["Day 3","Payroll and debt postings"],["Day 4","Account reconciliations and variance review"],["Day 5","Consolidation and eliminations"],["Day 5","Financial statements and management pack"],["Day 5","Review, sign-off and period lock"]],
+ skills:[["Oracle (GL, FCCS, ARCS)",4,"Technical accounting, intercompany, consolidation"],["SAP (FICO, FA, MM)",4,"Fixed assets, inventory, ledger postings"],["QuickBooks Online",4,"Bookkeeping and bank reconciliation"],["Xero",4,"Bookkeeping and bank reconciliation"],["Microsoft Excel",5,"Every stage: schedules, models, reconciliations"],["Power BI",3,"Management reporting"],["Tableau",3,"Management reporting"],["IFRS and IAS",4,"Leases, debt, revenue, consolidation"]],
+ reviews:[] /* add: {q:"exact quote",by:"Name, role or Upwork client"} */
+};
+/* ========= END OF CONTENT ========= */
+const C={ACCA:"#c8102e",IFRS:"#1f4e8c",Oracle:"#c74634",SAP:"#0070f2",QuickBooks:"#2ca01c",Xero:"#13b5ea","Power BI":"#f2c811",Tableau:"#e97627",Excel:"#217346"};
+const $=s=>document.querySelector(s),bd=n=>`<span class="bd" style="--c:${C[n]||"#888"}"><i></i>${n}</span>`;
+$("#hb").innerHTML=D.hero.map(bd).join("");
+const L=D.links,b=(u,t,p)=>u?`<a class="btn${p?" p":""}" href="${u}" ${u.startsWith("http")?'target="_blank" rel="noopener"':""}>${t}</a>`:"";
+$("#cta").innerHTML=b(L.upwork,"Hire me on Upwork",1)+b(L.resume,"Download resume")+b(L.linkedin,"LinkedIn");
+$("#ct").innerHTML=b(L.upwork,"Hire me on Upwork",1)+b(L.email&&"mailto:"+L.email,"Email")+b(L.linkedin,"LinkedIn")+b(L.resume,"Resume (PDF)");
+$("#stats").innerHTML=D.stats.map(s=>{const p=s[1]==="$M"||s[1]==="$M";return `<div class="st"><b data-to="${s[0]}" data-pre="${s[1]==="$M"?"$":""}" data-suf="${s[1]==="$M"?"M":s[1]==="+"?"+":""}">0</b><span>${s[2]}</span></div>`}).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,to=+el.dataset.to,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=el.dataset.pre+Math.round(to*k).toLocaleString()+el.dataset.suf;k<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}));
+document.querySelectorAll("[data-to]").forEach(e=>io.observe(e));
+let cur=0,timer;
+const tr=$("#tr");
+tr.innerHTML=D.stages.map((s,i)=>`<button class="sb" role="tab" data-i="${i}"><span class="n">${i+1}</span>${s.t}</button>`).join("");
+function show(i){cur=i;tr.style.setProperty("--p",i/(D.stages.length-1));tr.querySelectorAll(".sb").forEach((e,j)=>{e.setAttribute("aria-selected",j===i);e.classList.toggle("done",j<i)});
+ const s=D.stages[i],p=$("#pn");p.style.animation="none";p.offsetWidth;p.style.animation="";
+ p.innerHTML=`<h3>${i+1}. ${s.h}</h3><ul>${s.i.map(x=>`<li>${x}</li>`).join("")}</ul><div class="k">Tools at this stage${s.x?": "+s.x:""}</div>${s.k.map(bd).join("")}`}
+tr.onclick=e=>{const x=e.target.closest(".sb");if(x){clearInterval(timer);show(+x.dataset.i)}};
+show(0);
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)timer=setInterval(()=>show((cur+1)%D.stages.length),6000);
+$("#ex").innerHTML=D.jobs.map(j=>`<div class="ro"><b>${j[0]}</b><small>${j[1]}, ${j[2]}</small><div>${j[3]}</div></div>`).join("");
+$("#rs").innerHTML=D.papers.map(p=>`<div class="pp"><h3>${p[0]}</h3><small>${p[1]}</small><p>${p[2]}</p><a href="${p[3]}" target="_blank" rel="noopener">Read the paper</a></div>`).join("");
+D.reviews.length?$("#rv").innerHTML=D.reviews.map(r=>`<div class="pp"><p style="color:var(--ink)">“${r.q}”</p><small>${r.by}</small></div>`).join(""):$("#rvs").remove();
+
+const R=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const mk=(n,c)=>D.logos[n]?`<img src="${D.logos[n]}" alt="">`:`<b class="mk" style="--c:${c}${n==="Power BI"?";color:#111":""}">${n.slice(0,2)}</b>`,mi=(n,c)=>`<span class="mi">${mk(n,c)}${n}</span>`;
+const tl=["ACCA","IFRS","Oracle","SAP","QuickBooks","Xero","Power BI","Tableau","Excel"].map(n=>mi(n,C[n]||"#0e5a6e")).join(""),cp=["Telenor Shared Services","Nayatel","Mansoor and Co","Turing"].map(n=>mi(n,"#0e5a6e")).join("");
+$("#mt1").innerHTML=tl+tl;$("#mt2").innerHTML=cp+cp;
+const cl=$("#cl");
+cl.innerHTML=D.close.map(t=>`<div class="tk" role="checkbox" tabindex="0" aria-checked="false"><span class="bx">✓</span><span class="t">${t[1]}</span><span class="dy">${t[0]}</span></div>`).join("");
+const rw=[...cl.children];
+function up(){const n=rw.filter(r=>r.classList.contains("on")).length;rw.forEach(r=>r.setAttribute("aria-checked",r.classList.contains("on")));$("#pf").style.width=n/rw.length*100+"%";$("#pt").textContent=n+" of "+rw.length+" done"+(n===rw.length?". Period locked ✓":"")}
+function flip(r){r.classList.toggle("on");up()}
+rw.forEach(r=>{r.onclick=()=>flip(r);r.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();flip(r)}}});
+function play(){rw.forEach(r=>r.classList.remove("on"));up();rw.forEach((r,i)=>setTimeout(()=>{r.classList.add("on");up()},R?0:500+i*550))}
+$("#rp").onclick=play;up();
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();play()}}).observe(cl);
+$("#sk").innerHTML=D.skills.map(s=>`<div class="sk"><b>${s[0]}</b><div class="bar" role="img" aria-label="${s[0]}, level ${s[1]} of 5"><i data-w="${s[1]*20}"></i></div><small>Level ${s[1]}, ${["","aware","basic","working","advanced","expert"][s[1]]}. ${s[2]}</small></div>`).join("");
+const bo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.width=e.target.dataset.w+"%";bo.unobserve(e.target)}}));
+document.querySelectorAll("[data-w]").forEach(e=>bo.observe(e));
+function calc(){const P=+$("#lp").value||0,n=Math.min(360,Math.max(1,Math.round(+$("#ln").value||1))),r=(+$("#lr").value||0)/1200,adv=$("#lt").value==="s";
+let L=0;for(let k=0;k<n;k++)L+=P/Math.pow(1+r,k+(adv?0:1));
+let bal=L,pts=[L],rows=[],i1=0;
+for(let k=1;k<=n;k++){const o=bal;let q;if(adv){q=(bal-P)*r;bal=bal-P+q}else{q=bal*r;bal=bal+q-P}if(k<=12){i1+=q;rows.push([k,o,q,P,Math.max(0,bal)])}pts.push(Math.max(0,bal))}
+const f=x=>Math.round(x).toLocaleString();
+$("#lo").innerHTML=[["Lease liability at start",f(L)],["Right-of-use asset",f(L)],["Depreciation per month",f(L/n)],["Interest in year 1",f(i1)],["Total interest",f(P*n-L)],["Total payments",f(P*n)]].map(c=>`<div class="st"><b>${c[1]}</b><span>${c[0]}</span></div>`).join("");
+const W=360,H=90,m=Math.max(...pts)||1;
+$("#lc").innerHTML=`<polyline fill="none" stroke="var(--acc)" stroke-width="2.5" points="${pts.map((v,i)=>(i/n*W).toFixed(1)+","+(H-4-v/m*(H-10)).toFixed(1)).join(" ")}"/>`;
+$("#ls").innerHTML="<tr><th>Month</th><th>Opening</th><th>Interest</th><th>Payment</th><th>Closing</th></tr>"+rows.map(x=>"<tr><td>"+x[0]+"</td>"+x.slice(1).map(v=>"<td>"+f(v)+"</td>").join("")+"</tr>").join("")}
+["#lp","#ln","#lr","#lt"].forEach(q=>$(q).oninput=calc);calc();
+const fo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");fo.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll("main section .w>*").forEach(e=>{e.classList.add("fx");fo.observe(e)});
+</script>
+</body>
+</html>
